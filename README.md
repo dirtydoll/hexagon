@@ -8,4 +8,6 @@
 - **[Portal-Civilization-Terrain.zip](builds/Portal-Civilization-Terrain.zip?raw=true)** — предыдущая сборка: рельеф на всех 77 гексах, переключение атласа и сетки.
 - **[Hex-Terrain-v1.zip](builds/Hex-Terrain-v1.zip?raw=true)** — отдельно: тайлы и слои карты в PNG и SVG.
 
+- **[Portal-Civilization-Town-Art.zip](builds/Portal-Civilization-Town-Art.zip?raw=true)** — отдельно: 27 спрайтов девяти зданий (уровни I–III), листы сравнения и каталог улучшений. Это набор ассетов, не игровая сборка.
+
 Чтобы сыграть, распакуйте архив сборки и откройте `START.html` в браузере. Интернет и регистрация не нужны. Сохранение зависит от браузера и пути к файлу; между копиями оно может не перенестись автоматически.
